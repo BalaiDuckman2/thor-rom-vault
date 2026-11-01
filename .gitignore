@@ -1,0 +1,22 @@
+# Android / Gradle
+.gradle/
+build/
+.kotlin/
+local.properties
+.idea/
+*.iml
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Binaires (publiés en Release GitHub, pas dans le code)
+*.apk
+*.aab
+*.keystore
+*.jks
+
+# Script PC
+__pycache__/
+*.pyc
+.roms_cache.json
+roms.json
